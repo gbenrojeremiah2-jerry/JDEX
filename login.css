@@ -1,0 +1,77 @@
+body{
+    margin: 0;
+    text-align: center;
+}
+img{
+    width: 50px;
+}
+.profile{
+    padding-top: 5rem;
+    color:rgba(34, 33, 33, 0.568);
+    span {
+        color: rgba(3, 65, 3, 0.966);
+    }
+    font: bolder;
+    h3{
+        color:black;
+    }
+}
+.middle{
+    padding-top: 5rem;
+            color: black  ;
+button{
+    border-radius: 17px;
+    padding: 5px;
+    background-color: rgba(3, 65, 3, 0.966); 
+    color: white;
+}
+button:hover{
+    background-color: rgba(7, 141, 7, 0.877);
+    cursor: pointer;    
+}
+}
+.link {
+    padding-top: 8rem;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: space-between;
+}
+.link a {
+    text-decoration: none;
+    color: rgba(7, 141, 7, 0.877);
+    margin: auto;
+}
+/* Laptop Media Query */
+@media screen and (min-width: 1024px) {
+
+  /* PROFILE SECTION */
+  .profile {
+    padding-top: 6rem; /* more spacing on laptops */
+  }
+
+  .profile span {
+    font-size: 18px; /* bigger highlight text */
+  }
+
+  .profile h3 {
+    font-size: 24px; /* bigger heading */
+  }
+
+  /* MIDDLE SECTION BUTTONS */
+  .middle button {
+    padding: 10px 20px; /* larger button */
+    font-size: 16px;
+  }
+
+  /* LINK SECTION */
+  .link {
+    gap: 10px; /* more space between links */
+    justify-content: center; /* center links on laptops */
+  }
+
+  .link a {
+    font-size: 16px; /* larger link text */
+  }
+}
+

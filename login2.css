@@ -1,0 +1,181 @@
+body {
+  padding: 1rem;
+}
+.head h1 {
+  padding-top: 2rem;
+  text-align: center;
+  color: rgba(34, 33, 33, 0.568);
+  span {
+    color: rgba(3, 65, 3, 0.966);
+  }
+}
+.acc {
+  h3 {
+    font-weight: 900;
+    font-size: 24px;
+  }
+  input {
+    margin-top: 1rem;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid rgba(34, 33, 33, 0.568);
+    width: 290px;
+    height: 30px;
+  }
+  span {
+    color: rgba(3, 65, 3, 0.966);
+  }
+}
+.end {
+  padding-top: 8rem;
+  text-align: center;
+  span {
+    color: rgba(3, 65, 3, 0.966);
+    font-weight: bolder;
+  }
+  a button {
+    text-decoration: none;
+    color: white;
+  }
+
+  button {
+    margin-top: 1rem;
+    border-radius: 17px;
+    background-color: rgba(3, 65, 3, 0.966);
+    font-size: 16px;
+    width: 300px;
+    height: 40px;
+  }
+  button:hover {
+    background-color: rgba(7, 141, 7, 0.877);
+    cursor: pointer;
+  }
+}
+.back {
+  a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+  align-items: center;
+  img {
+    width: 40px;
+  }
+
+  span {
+    color: rgba(3, 65, 3, 0.966);
+    font-weight: bolder;
+  }
+}
+/* Laptop Media Query */
+/* -------------------- LAPTOP -------------------- */
+@media screen and (min-width: 1024px) {
+  body {
+    padding: 2rem 4rem;
+  }
+
+  .back img {
+    width: 50px;
+  }
+
+  .back span {
+    font-size: 18px;
+  }
+
+  .head {
+    padding-top: 3rem;
+  }
+
+  .input_pass input {
+    width: 400px;
+    height: 45px;
+  }
+
+  .input_pass p {
+    font-size: 26px;
+  }
+
+  .input_pass p span {
+    font-size: 16px;
+  }
+
+  .button button {
+    width: 400px;
+    height: 45px;
+    font-size: 18px;
+  }
+
+  .button {
+    padding-top: 5rem;
+  }
+}
+
+/* -------------------- TABLET -------------------- */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  body {
+    padding: 1.5rem 3rem;
+  }
+
+  .back img {
+    width: 45px;
+  }
+
+  .back span {
+    font-size: 16px;
+  }
+
+  .input_pass input,
+  .button button {
+    width: 350px;
+    height: 42px;
+  }
+
+  .input_pass p {
+    font-size: 24px;
+  }
+
+  .input_pass p span {
+    font-size: 15px;
+  }
+}
+
+/* -------------------- MOBILE -------------------- */
+@media screen and (max-width: 767px) {
+  body {
+    padding: 1rem;
+  }
+
+  .back {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .back img {
+    width: 35px;
+  }
+
+  .back span {
+    font-size: 14px;
+  }
+
+  .input_pass input,
+  .button button {
+    width: 90%;
+    height: 40px;
+  }
+
+  .input_pass p {
+    font-size: 20px;
+  }
+
+  .input_pass p span {
+    font-size: 14px;
+  }
+
+  .button {
+    padding-top: 3rem;
+  }
+}
